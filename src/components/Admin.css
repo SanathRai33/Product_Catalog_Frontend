@@ -1,0 +1,271 @@
+/* Global Body Styling */
+body {
+    font-family: 'Merriweather', serif; /* Premium serif font for elegance */
+    background-color: #fafafa; /* Softer background for a modern feel */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Heading Styling */
+h1 {
+    color: #4a6b50; /* Sophisticated darker herbal green */
+    margin-top: 20px;
+    font-size: 2.5rem; /* Slightly larger for prominence */
+    text-align: center;
+    font-family: 'Playfair Display', serif; /* Elegant font for headers */
+}
+
+/* Delete Container */
+.delcontainer {
+    margin: 40px auto;
+    padding: 30px;
+    max-width: 600px;
+    border: 3px solid #4a6b50; /* Darker green border for elegance */
+    border-radius: 15px; /* Softer border-radius for premium feel */
+    background-color: #eef4ea; /* Gentle greenish-white for freshness */
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+    transition: transform 0.3s ease; /* Animation on hover */
+}
+
+.delcontainer:hover {
+    transform: translateY(-3px); /* Lift effect on hover */
+}
+
+/* Product Label */
+.namebx1 {
+    font-weight: bold;
+    margin-right: 10px;
+    color: #4a6b50; /* Consistent herbal dark green */
+    font-size: 1.1rem; /* Slightly larger text for readability */
+}
+
+/* Product Dropdown */
+.namebx {
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    width: 220px;
+    margin-bottom: 20px;
+    display: block;
+    margin: 0 auto;
+    font-size: 1rem;
+    font-family: 'Merriweather', serif;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease; /* Smooth border transition */
+}
+
+.namebx:focus {
+    border-color: #4a6b50; /* Highlight border on focus */
+}
+
+/* Buttons Styling */
+.logout, .logout1 {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.logout {
+    background-color: #5a854c; /* Elegant herbal green */
+    color: white;
+}
+
+.logout1 {
+    background-color: #a52a2a; /* Premium red */
+    color: white;
+}
+
+/* Hover Effects for Buttons */
+.logout:hover, .logout1:hover {
+    transform: translateY(-3px); /* Slight lift effect for interaction */
+    opacity: 0.9;
+}
+
+/* Navigation Links */
+.mannav-container {
+    margin: 30px auto;
+    text-align: center;
+}
+
+.mannav-container a {
+    text-decoration: none;
+    color: #5a854c; /* Herbal green for links */
+    padding: 12px 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 5px;
+    display: inline-block;
+    font-family: 'Merriweather', serif;
+    background-color: #f7f7f7;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Add hover transition */
+}
+
+.mannav-container a:hover {
+    background-color: #e3edd7; /* Softer green hover effect */
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+/* Responsive Design for Mobile */
+@media screen and (max-width: 600px) {
+    .delcontainer {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .namebx {
+        width: 100%;
+    }
+}
+
+/* Logout Confirmation Modal */
+.logout-confirmation-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* Softer, transparent black */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Logout Confirmation Box */
+.logout-confirmation-box {
+    background-color: #fff; /* Crisp white background for contrast */
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 400px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Deeper shadow for premium depth */
+    border: 3px solid #a67b5b; /* Premium brown border */
+    transition: transform 0.3s ease; /* Animation on open */
+}
+
+.logout-confirmation-box:hover {
+    transform: translateY(-2px); /* Lift effect on hover */
+}
+
+/* Modal Heading */
+.logout-confirmation-box h2 {
+    color: #4a6b50; /* Sophisticated dark herbal green */
+    font-size: 26px;
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif; /* Elegant heading font */
+}
+
+/* Buttons in the Modal */
+.confirm-logout, .cancel-logout {
+    margin: 15px;
+    padding: 14px 40px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    border: none;
+}
+
+/* Confirm Logout Button */
+.confirm-logout {
+    background-color: #5a854c;
+    color: white;
+}
+
+.confirm-logout:hover {
+    background-color: #4b7340; /* Darker shade on hover */
+}
+
+/* Cancel Logout Button */
+.cancel-logout {
+    background-color: #a67b5b; /* Premium brown */
+    color: white;
+}
+
+.cancel-logout:hover {
+    background-color: #8b6547; /* Darker shade on hover */
+}
+
+/* Active State for Links */
+.delcontainer a.active {
+    background-color: #e0f7df; /* Highlight active links */
+}
+
+/* Update Form Styling */
+.update-form-container {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.update-form-container input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #a67b5b; /* Brown border */
+    border-radius: 4px;
+    transition: border-color 0.3s ease; /* Smooth border transition */
+}
+
+.update-form-container input:focus {
+    border-color: #5a854c; /* Highlight border on focus */
+}
+
+/* Update Buttons */
+.update-confirm,
+.update-cancel {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Confirm Update Button */
+.update-confirm {
+    background-color: #5a854c; /* Dark green */
+    color: white;
+}
+
+.update-confirm:hover {
+    background-color: #4b7340; /* Darker shade on hover */
+}
+
+/* Cancel Update Button */
+.update-cancel {
+    background-color: #a67b5b; /* Brown */
+    color: white;
+}
+
+.update-cancel:hover {
+    background-color: #8b6547; /* Darker shade on hover */
+}
+.update-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 50px; /* Rounded corners for a premium look */
+    background-color: #5a854c; /* Herbal green */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease; /* Smooth transition */
+    cursor: pointer;
+    margin: 10px;
+}
+
+.update-btn:hover {
+    background-color: #4b7340; /* Darker green on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+    opacity: 0.9;
+}
