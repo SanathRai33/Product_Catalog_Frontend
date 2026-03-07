@@ -6,7 +6,7 @@ body {
     margin-right: 100px;
     padding: 0;
     overflow-x: hidden; /* Prevent horizontal overflow */
-    max-width: 98%;
+    max-width: 99%;
     margin: 0 auto; /* Automatically center the content */
     padding: 0;
 }

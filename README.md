@@ -1,70 +1,220 @@
-# Getting Started with Create React App
+# Satvam Product Catalog
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application for managing and showcasing herbal products from Satvam, a herbal wellness company. This is a 5th semester college project.
 
-## Available Scripts
+## 📋 Project Overview
 
-In the project directory, you can run:
+Satvam Product Catalog is a modern e-commerce platform built to display, manage, and organize herbal products. The application features user authentication, product management, and an admin dashboard for managing inventory.
 
-### `npm start`
+## 🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Backend
+- **Framework**: Spring Boot (Java)
+- **Database**: SQL-based (configured in application.properties)
+- **Build Tool**: Maven
+- **API**: RESTful APIs
+- **CORS**: Enabled for cross-origin requests
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Frontend
+- **Framework**: React.js
+- **Styling**: CSS3
+- **State Management**: React Context API
+- **Testing**: Jest
+- **Build Tool**: Create React App
 
-### `npm test`
+## 📁 Project Structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```
+Product_Catalog/
+├── productcatalog/                 # Spring Boot Backend
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/fsd2425/productcatalog/
+│   │   │   │   ├── controller/     # REST Controllers
+│   │   │   │   ├── service/        # Business Logic
+│   │   │   │   ├── repository/     # Data Access Layer
+│   │   │   │   ├── Entity/         # JPA Entities
+│   │   │   │   ├── CorsConfig.java # CORS Configuration
+│   │   │   │   └── ProductcatalogApplication.java
+│   │   │   └── resources/
+│   │   │       └── application.properties
+│   │   └── test/                   # Unit Tests
+│   ├── pom.xml                     # Maven Dependencies
+│   └── target/                     # Build Output
+│
+└── projbackprod/                   # React Frontend
+    ├── public/
+    ├── src/
+    │   ├── components/
+    │   │   ├── Navbar.js           # Navigation Component
+    │   │   ├── Home.js             # Home Page
+    │   │   ├── Product.js          # Product Display
+    │   │   ├── Admin.js            # Admin Dashboard
+    │   │   ├── User.js             # User Profile
+    │   │   ├── Login.js            # Login Component
+    │   │   ├── Form.js             # Product Form
+    │   │   ├── About.js            # About Page
+    │   │   ├── Contact.js          # Contact Page
+    │   │   ├── Usercontext.js      # User Context
+    │   │   ├── Authcontext.js      # Auth Context
+    │   │   └── images/             # Component Assets
+    │   ├── App.js
+    │   └── index.js
+    ├── package.json                # Dependencies
+    └── README.md
+```
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### User Features
+- ✅ User registration and login
+- ✅ Browse product catalog
+- ✅ Search and filter products
+- ✅ View product details
+- ✅ User profile management
+- ✅ Contact and About pages
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Admin Features
+- ✅ Admin dashboard
+- ✅ Add/Edit/Delete products
+- ✅ View all products
+- ✅ User management
+- ✅ Product inventory management
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### General Features
+- ✅ Responsive design
+- ✅ Secure authentication
+- ✅ RESTful API architecture
+- ✅ CORS enabled for frontend-backend communication
+- ✅ Protected routes
 
-### `npm run eject`
+## 🚀 Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Prerequisites
+- Java 11 or higher
+- Maven 3.6+
+- Node.js 14+ and npm
+- MySQL or any SQL database
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Backend Setup
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Navigate to backend directory:**
+   ```bash
+   cd productcatalog
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2. **Configure database:**
+   - Open `src/main/resources/application.properties`
+   - Update database connection details:
+   ```properties
+   spring.datasource.url=jdbc:mysql://localhost:3306/satvam
+   spring.datasource.username=root
+   spring.datasource.password=your_password
+   spring.jpa.hibernate.ddl-auto=update
+   ```
 
-## Learn More
+3. **Build the project:**
+   ```bash
+   mvn clean install
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. **Run the application:**
+   ```bash
+   mvn spring-boot:run
+   ```
+   The backend will start on `http://localhost:8080`
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Frontend Setup
 
-### Code Splitting
+1. **Navigate to frontend directory:**
+   ```bash
+   cd projbackprod
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-### Analyzing the Bundle Size
+3. **Start the development server:**
+   ```bash
+   npm start
+   ```
+   The frontend will open on `http://localhost:3000`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📡 API Endpoints
 
-### Making a Progressive Web App
+### Products
+- `GET /api/products` - Get all products
+- `GET /api/products/:id` - Get product by ID
+- `POST /api/products` - Create new product (Admin)
+- `PUT /api/products/:id` - Update product (Admin)
+- `DELETE /api/products/:id` - Delete product (Admin)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Users
+- `POST /api/auth/register` - Register new user
+- `POST /api/auth/login` - Login user
+- `GET /api/users/:id` - Get user details
 
-### Advanced Configuration
+## 🔐 Authentication
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The application uses JWT (JSON Web Tokens) for authentication:
+- Users can register with email and password
+- Login returns authentication token
+- Token is required for protected endpoints
+- Admin routes have special authorization
 
-### Deployment
+## 🧪 Testing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Backend Tests
+```bash
+cd productcatalog
+mvn test
+```
 
-### `npm run build` fails to minify
+### Frontend Tests
+```bash
+cd projbackprod
+npm test
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📝 Environment Variables
+
+Create `.env` file in `projbackprod/` if needed:
+```
+REACT_APP_API_BASE_URL=http://localhost:8080
+```
+
+## 🤝 Contributing
+
+This is an educational project. Feel free to contribute by:
+- Reporting bugs
+- Suggesting new features
+- Improving documentation
+- Optimizing code
+
+## 📄 License
+
+This project is created for educational purposes as part of a college curriculum.
+
+## 👥 Project Team
+
+**5th Semester FSD Project**
+- Course: Full Stack Development
+- Organization: Satvam (Herbal Products)
+- Year: 2026
+
+## 📞 Support
+
+For issues or questions, please refer to the project documentation or contact your instructor.
+
+## 🔗 Quick Links
+
+- [Backend Documentation](./productcatalog/HELP.md)
+- [Frontend Documentation](./projbackprod/README.md)
+
+---
+
+**Project Status**: ✅ Active Development
+
+Last Updated: March 2026

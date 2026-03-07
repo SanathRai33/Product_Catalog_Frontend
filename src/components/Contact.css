@@ -1,0 +1,66 @@
+.Contact{
+    height: 700px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    animation: zooming 0.9s ease-in;
+}
+
+.top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -100px;
+}
+
+.txt{
+    font-size: 2rem;
+    font-weight: 700;
+    width: 200px;
+    height: 100px;
+}
+
+.img{
+    background-image: url("./images/leaf.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 200px;
+    height: 100px;
+}
+
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.icon{
+    font-size: 2rem;
+}
+.dtl{
+    font-size: 1.2rem;
+}
+
+.box{
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 300px;
+    height: 150px;
+    padding: 10px 5px 5px 5px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+@keyframes zooming {
+    0%{
+        transform: scale(0);
+    }
+    100%{
+        transform: scale(1);
+    }
+}

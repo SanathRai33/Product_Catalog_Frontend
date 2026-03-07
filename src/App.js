@@ -13,6 +13,8 @@ import Login from './components/Login';
 import { AuthProvider } from './components/Authcontext';
 import Home from './components/Home';
 import AboutUs from './components/About';
+import Contact from './components/Contact';
+
 function App() {
   return (
     <div className="App">
@@ -26,6 +28,7 @@ function App() {
         <Route path="User" element={<User />} />
         <Route path="Login" element={<Login />} />
         <Route path="About" element={<AboutUs />} />
+        <Route path="Contact" element={<Contact />}/>
         <Route path="Admin" element={<Protection><Admin /></Protection>} >
         <Route path="Form" element={<FormComponent />} />
         </Route>

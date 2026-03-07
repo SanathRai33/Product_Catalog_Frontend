@@ -20,6 +20,48 @@
 .description-section {
   text-align: center;
   margin-bottom: 50px;
+  display: flex;
+  animation: fadeIn 1.2s ease-in; 
+}
+
+.description-section .products-image{
+  width: 400px;
+  height: auto;
+}
+
+.description-section h1 {
+  color: #3A5A40; /* Earthy green for headings */
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.description-section p {
+  padding: 45px;
+  font-size: 1.2rem;
+  line-height: 1.65;
+  margin-bottom: 20px;
+  text-align: start;
+  animation: slideUp 1s ease-in-out; /* Slide-up animation */
+}
+
+.hero-section {
+  text-align: center;
+  margin: 50px 0;
+  display: flex;
+}
+
+.hero-section p {
+  font-size: 1.3rem;
+  color: #2E7D32; /* Green for product description */
+  margin-bottom: 20px;
+}
+
+.local{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
 }
 
 .description-section .hero-image {
@@ -178,6 +220,7 @@
   }
 }
 
+
 /* Keyframes for animations */
 @keyframes fadeIn {
   from {
@@ -221,6 +264,7 @@
   }
 }
 
+
 @keyframes zoomIn {
   from {
     transform: scale(0.8);
@@ -242,4 +286,18 @@
   60% {
     transform: translateY(-5px);
   }
+}
+
+.mySlidesn img {
+  width: 120%;
+  height: 550px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.slideshown-container {
+  max-width: 100%;
+  position: relative;
 }

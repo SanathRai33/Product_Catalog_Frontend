@@ -1,9 +1,32 @@
+import React, { useState, useEffect } from 'react';
 import React from 'react';
 import { useNavigate } from 'react-router-dom'; // Import useNavigate
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faEnvelope, faPhone } from '@fortawesome/free-solid-svg-icons'; // Email and Phone Icons
 import { faXTwitter, faInstagram, faFacebook } from '@fortawesome/free-brands-svg-icons'; // Social Icons
 import './About.css';
+import sg from "./images/satvan.png";
+import log from './images/log.png';
+import nat from './images/nat.jpeg';
+import nat1 from './images/nat1.jpeg';
+import nat2 from './images/nat2.jpeg';
+import nat3 from './images/nat3.jpeg';
+
+const AboutUs = () => {
+    const navigate = useNavigate(); 
+    const nature = [nat, nat1, nat2, nat3];
+    const [currentSlide, setCurrentSlide] = useState(0);
+
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setCurrentSlide((prevSlide) => (prevSlide + 1) % nature.length);
+        }, 3000); 
+        return () => clearInterval(interval);
+    }, [nature.length]);
+
+    const handleClick = () => {
+      navigate('/User'); 
+  };
 import satvam from "./images/sg.png";
 import sg from "./images/satvan.png";
 import log from './images/log.png';
@@ -17,6 +40,39 @@ const AboutUs = () => {
 
   return (
     <div className="about-us">
+      <section className="description-section">
+        <div>
+          <h1>We Are Your Favourite Store</h1>
+          <p>
+            "Pāniyam praninām pränaha", Water bestows the Vitality of life.
+             Water is rightly considered as "Elan vital" for the complete blossoming of the human health.
+              It is understood that the human body is anywhere from 55% to 78% water depending on body size. 
+              Every system in human body depends on water.<br/><br/>
+            ...Analyzing today's need of healthy drinking water in a modern way we at Hardik Herbals preparea refreshing
+              herbal beverage by exploring the rich ancient wisdom of influsing natural herb's into safe drinking water.
+              M/s Hardik Herbals is an industrial Unit intends to manufacture and sale of herbal drinking water and other herbal
+              products and beverages. This helps people for thirst quenching and to stay healthy in their routine stressful life
+               with the support of traditional ayurveda knowledge and scientific process/packaging technology in this new age era.\
+               </p>
+        </div>
+        <div>
+            <img src={sg} alt="Herbal Products" className="products-image" />
+        </div>
+      </section>
+      <section className="hero-section">
+      <div className="slideshown-container">
+        {nature.map((image, index) => (
+          <div className="mySlidesn fade" key={index}
+            style={{ display: index === currentSlide ? 'block' : 'none' }}>
+            <img src={image} alt={`Slide ${index + 1}`} onClick={handleClick}/>
+          </div>
+            ))}
+        </div>
+        <div className='local'>
+        <p>Herbal Products</p>
+        <h4>Produced from local form</h4>
+        <button className="cta-button" onClick={handleStartShopping}>Start Shopping</button>
+        </div>
       <section className="products-section">
         <p>Explore our range of eco-friendly and herbal products.</p>
       </section>

@@ -5,7 +5,7 @@ export const AuthProvider = ({children}) => {
     const Login = (uid,pass,callback) => {
 
     let flag=false
-    if (uid==='Manvith' && pass==='123@vpt'){
+    if (uid==='Sanath' && pass==='123@vpt'){
         flag=true
     }
     else{
