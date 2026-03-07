@@ -1,0 +1,270 @@
+/* General Styles */
+body {
+    font-family: 'Merriweather', serif; /* Premium serif font */
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #4b7340; /* Herbal dark green */
+    animation: fadeIn 0.5s ease forwards; /* Fade in animation for header */
+}
+
+.header1 img {
+    width: 80px;
+    height: auto;
+    animation: slideInLeft 0.5s ease forwards; /* Slide in animation for logo */
+}
+
+.logo {
+    font-family: 'Merriweather', serif;
+    font-size: 2rem;
+    color: white;
+    animation: fadeIn 0.5s ease forwards; /* Fade in animation for logo text */
+}
+
+/* Main Section */
+.products {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #e0f7df; /* Soft herbal green */
+    color: #5a854c; /* Dark green for text */
+    margin-bottom: 30px;
+    animation: fadeIn 0.5s ease forwards; /* Fade in animation for products section */
+}
+
+.products p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    opacity: 0; /* Start invisible */
+    animation: fadeInUp 0.5s ease forwards; /* Fade in up animation */
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.dropdown label {
+    font-weight: bold;
+    color: #5a854c;
+    margin-right: 10px;
+}
+
+.dropdown-icon {
+    width: 30px;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    position: absolute;
+    background-color: #fff; /* White background for dropdown */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    z-index: 1;
+    opacity: 0; /* Start invisible */
+    transform: translateY(-10px); /* Slightly lifted */
+    animation: dropdownFadeIn 0.3s ease forwards; /* Dropdown fade-in animation */
+}
+
+.dropdown-menu button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #4b7340; /* Herbal dark green */
+    color: white;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.dropdown-menu button:hover {
+    background-color: #3d5f33; /* Darker green on hover */
+}
+
+/* User List */
+.user-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.user-item {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Elegant shadow */
+    transition: transform 0.3s ease;
+    width: 300px;
+    opacity: 0; /* Start invisible */
+    animation: fadeInUp 0.5s ease forwards; /* Animation for user items */
+}
+
+.user-item:hover {
+    transform: scale(1.05); /* Subtle zoom on hover */
+}
+
+.user-item h2 {
+    color: #4b7340; /* Herbal dark green */
+}
+
+.user-item img {
+    width: 100%; /* Make images responsive */
+    max-width: 200px; /* Set a maximum width for images */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px; /* Keep the rounded corners */
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease; /* Smooth zoom on hover */
+}
+
+.user-item img:hover {
+    transform: scale(1.1); /* Slightly zoom image on hover */
+}
+
+/* Footer */
+.footer1 {
+    padding: 30px;
+    text-align: center;
+    background-color: #4b7340;
+    color: white;
+    animation: fadeIn 0.5s ease forwards; /* Fade in animation */
+}
+
+.footer1 p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.footer-logo1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.footer-logo1 img {
+    width: 60px; /* Slightly increase footer logo size */
+    height: auto; /* Maintain aspect ratio */
+    margin-bottom: 15px; /* Add more spacing */
+}
+
+.footer-logo1 p {
+    font-size: 0.9rem;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    .user-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .user-item {
+        width: 90%; /* Full width on small screens */
+    }
+
+    .products img {
+        max-width: 100%; /* Full width for product images on smaller screens */
+    }
+}
+
+/* Dropdown Sort Button */
+.sort-button {
+    background-color: #d7c49e; /* Light brown background */
+    border: 1px solid #a67b5b; /* Darker brown border */
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #333; /* Dark text for contrast */
+    margin-left: 20px;
+}
+
+.sort-button:hover {
+    background-color: #c3b18d; /* Slightly darker brown on hover */
+}
+
+.dropdown-menu {
+    position: absolute;
+    background-color: #ffffff; /* White background for dropdown */
+    border: 1px solid #a67b5b; /* Brown border */
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 5px;
+    z-index: 100;
+}
+
+.dropdown-menu button {
+    background-color: #f4f4f4; /* Light grey background */
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    color: #333; /* Dark text */
+}
+
+.dropdown-menu button:hover {
+    background-color: #e2f0e3; /* Light green background on hover */
+}
+
+/* Positioning the dropdown to the left */
+.dropdown {
+    float: left;
+    position: relative;
+    margin-left: 20px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes dropdownFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,106 @@
+.formcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #8B4513; 
+    border-radius: 10px;
+    background-color: #F4F1DE; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease forwards; /* Fade-in animation for form container */
+}
+
+.nameboxs {
+    margin-bottom: 10px;
+}
+
+.namebox1 {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #3B3B3B; 
+    margin-bottom: 5px;
+    display: block;
+    opacity: 0; /* Start invisible */
+    animation: fadeIn 0.5s ease forwards; /* Fade-in for name label */
+    animation-delay: 0.2s; /* Delay for smooth transition */
+}
+
+.namebox {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #8B4513; 
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #D9EAD3; 
+    color: #3B3B3B;
+    transition: border-color 0.3s ease; /* Transition for border color */
+}
+
+.namebox:focus {
+    border-color: #5B3A29; /* Darker border on focus */
+    outline: none; /* Remove default outline */
+}
+
+.addbox, .imagebox {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btnbox {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btnbox .namebox {
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Transition for background color and scale */
+}
+
+.btnbox .namebox:hover {
+    background-color: #8B4513; 
+    color: #FFFFFF;
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+textarea.namebox {
+    resize: none;
+}
+
+input[type="file"].namebox {
+    padding: 5px;
+    background-color: #F9F9F9;
+    transition: background-color 0.3s ease; /* Transition for background color */
+}
+
+input[type="file"].namebox:hover {
+    background-color: #E9E9E9; /* Slightly darker on hover */
+}
+
+span {
+    font-size: 0.9em;
+    color: #8B4513; 
+}
+
+img {
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #8B4513; 
+    width: 100px; /* Ensure responsive image */
+    height: 100px; /* Maintain aspect ratio */
+    
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

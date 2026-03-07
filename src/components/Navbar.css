@@ -1,0 +1,71 @@
+.container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #053906;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Montserrat', sans-serif;
+}
+
+.nav-icon-button {
+  background-color: transparent;
+  border-radius: 50%;
+  border: 1px solid black;
+  color: #000000; /* Dark green for icons */
+  font-size: 24px;
+  margin-right: 50px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  padding-top: 5px;
+}
+
+.for{
+  margin-right: 600px;
+}
+
+.nav-icon-button:hover {
+  background-color: rgba(256, 256, 256, 0.5) /* Change icon color on hover */
+}
+
+/* Generic Link Styling */
+.container a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+  transition: all 0.3s ease;
+  margin-left: 80px; /* Increased margin for more space between links */
+}
+
+.container a:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+a.active {
+  border: 1px solid #000000; /* Highlight active page */
+  background-color: rgba(255, 255, 255, 0.793);
+  color: #000000;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 20px;
+    background-color: #88b389;
+  }
+
+  .container a {
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}

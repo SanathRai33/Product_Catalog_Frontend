@@ -1,0 +1,317 @@
+/* General Styles */
+body {
+    font-family: 'Merriweather', serif; /* Premium serif font */
+    background-color: #f4f4f4;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 0;
+    overflow-x: hidden; /* Prevent horizontal overflow */
+    max-width: 99%;
+    margin: 0 auto; /* Automatically center the content */
+    padding: 0;
+}
+
+h1, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #462626; /* Herbal dark green */
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    margin-top: 1px;
+}
+
+.header1 img {
+    width: 80px;
+    height: auto;
+    animation: slideInLeft 0.5s ease forwards; 
+    padding-left: 25px;
+}
+
+.logo {
+    font-family: 'Merriweather', serif;
+    font-size: 3rem;
+    padding-right: 25px;
+    color: white;
+    animation: fadeIn 0.5s ease forwards; /* Fade in animation for logo text */
+}
+
+/* Hero Section */
+.hero1 {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #e0f7df; /* Soft herbal green */
+    font-size: 1.5rem;
+    color: #5a854c; /* Dark green for text */
+    margin-bottom: 30px;
+}
+
+/* Animation for hero1 paragraph */
+.hero1 p {
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: "Secular One";
+    color: #006F0A;
+    text-shadow: 3px 2px 5px rgba(0, 0, 0, 0.44);
+    animation: slideInRight 0.8s linear forwards; /* Slide in from right */
+    opacity: 0; /* Start with invisible */
+    margin-top: 20px; /* Optional margin for spacing */
+}
+
+/* Keyframe for sliding in from right */
+@keyframes slideInRight {
+    from {
+        transform: translateX(200px); /* Start 100px to the right */
+        opacity: 0; /* Fully transparent at the start */
+    }
+    to {
+        transform: translateX(0); /* End at the original position */
+        opacity: 1; /* Fully visible at the end */
+    }
+}
+
+.band{
+    background-image: url("./images/band.png");
+    background-color: aquamarine;
+    background-size: cover;
+    height: 150px;
+    width: 80%;
+    margin: 50px 200px;
+}
+
+.hero2 {
+    text-align: center;
+    background-color: #e0f7df;
+    font-size: 1.5rem;
+
+}
+
+.slideshow-container {
+    max-width: 100%;
+    position: relative;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.dot {
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #a67b5b; /* Premium brown */
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Add scaling on hover */
+}
+
+.dot:hover {
+    transform: scale(1.2); /* Scale on hover */
+}
+
+.active, .dot:hover {
+    background-color: #4b7340; /* Dark green */
+}
+
+/* Features Section */
+.features1 {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    background-color: #fff; /* Clean white background */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    animation: fadeIn 0.5s ease forwards; /* Fade in animation */
+}
+
+.feature-item1 {
+    text-align: center;
+    flex-basis: 30%;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0; /* Start with invisible */
+    animation: fadeInUp 0.5s ease forwards; /* Animation for each feature item */
+}
+
+.feature-item1:nth-child(1) {
+    animation-delay: 0.1s; /* Delay for staggered effect */
+}
+.feature-item1:nth-child(2) {
+    animation-delay: 0.2s; /* Delay for staggered effect */
+}
+.feature-item1:nth-child(3) {
+    animation-delay: 0.3s; /* Delay for staggered effect */
+}
+
+.feature-item1:hover {
+    transform: scale(1.1) translateY(-5px); /* Subtle zoom and lift on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Elevate shadow on hover */
+}
+
+.feature-item1 img {
+    max-width: 100px;
+    margin-bottom: 15px;
+}
+
+.feature-item1 p {
+    color: #4b7340;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Products Section */
+.products1 {
+    text-align: center;
+    padding: 50px;
+    background-color: #e0f7df;
+    color: #5a854c;
+    animation: fadeIn 0.5s ease forwards; /* Fade in animation */
+}
+
+.products1 p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn-products1 {
+    background-color: #113d05;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-products1:hover {
+    background-color: #3d5f33;
+    transform: scale(1.05) translateY(-2px); /* Scale and lift on hover */
+}
+
+.product-list1 {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.product-item1 {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    flex-basis: 45%;
+    transition: transform 0.3s ease;
+    opacity: 0; /* Start with invisible */
+    animation: fadeInUp 0.5s ease forwards; /* Animation for each product item */
+}
+
+.product-item1:nth-child(1) {
+    animation-delay: 0.1s; /* Delay for staggered effect */
+}
+.product-item1:nth-child(2) {
+    animation-delay: 0.2s; /* Delay for staggered effect */
+}
+
+.product-item1:hover {
+    transform: scale(1.05);
+}
+
+.product-item1 img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.product-item1 p {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #4b7340;
+}
+
+.product-item1 strong {
+    font-size: 1.2rem;
+    color: #a67b5b; /* Premium brown for price */
+}
+.footer1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items horizontally */
+    justify-content: center; /* Center items vertically */
+    padding: 20px;
+    background-color: #F4F1DE; /* Optional: change to your preferred background */
+    border-top: 2px solid #000000; /* Optional: add a border at the top */
+}
+
+.footer1 p {
+    margin: 5px 0; /* Add some margin for spacing */
+    text-align: center; /* Center align text */
+    color: #000000; /* Use a color that fits your theme */
+}
+
+.footer-logo1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items in the logo section */
+    margin: 10px 0; /* Space between the logo and text */
+}
+
+.social-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items */
+    margin-top: 10px; /* Space above the social section */
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px; /* Space between icons */
+}
+
+.social-icons a {
+    color: #8B4513; /* Change the color of icons */
+    text-decoration: none; /* Remove underline from links */
+    font-size: 1.2em; /* Adjust icon size */
+}
+
+.social-icons a:hover {
+    color: #000000; /* Change color on hover */
+}
+
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    .feature-item1, .product-item1 {
+        flex-basis: 100%;
+        margin-bottom: 20px;
+    }
+
+    .products1 {
+        padding: 30px 10px;
+    }
+}
+
