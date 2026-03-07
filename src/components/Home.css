@@ -25,20 +25,18 @@ h1, p {
     background-color: #462626; /* Herbal dark green */
     border-top-right-radius: 10px;
     border-top-left-radius: 10px;
-    margin-top: 1px;
+    margin-top: 5px;
 }
 
 .header1 img {
     width: 80px;
     height: auto;
-    animation: slideInLeft 0.5s ease forwards; 
-    padding-left: 25px;
+    animation: slideInLeft 0.5s ease forwards; /* Slide in animation for logo */
 }
 
 .logo {
     font-family: 'Merriweather', serif;
-    font-size: 3rem;
-    padding-right: 25px;
+    font-size: 2rem;
     color: white;
     animation: fadeIn 0.5s ease forwards; /* Fade in animation for logo text */
 }
@@ -85,26 +83,20 @@ h1, p {
     width: 80%;
     margin: 50px 200px;
 }
-
-.hero2 {
-    text-align: center;
-    background-color: #e0f7df;
-    font-size: 1.5rem;
-
-}
-
 .slideshow-container {
     max-width: 100%;
     position: relative;
+    margin: auto;
 }
 
 .mySlides img {
     width: 100%;
-    height: 550px;
+    height: auto;
     object-fit: cover;
     border-radius: 10px;
     cursor: pointer;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Elegant shadow */
+    /* No animations on hover */
 }
 
 .dot {

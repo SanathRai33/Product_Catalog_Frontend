@@ -1,34 +1,16 @@
-.full{
-    padding-top: 100px;
-    width: 100%;
-    height: 640px;
-    border-radius: 10px 10px 3px 3px;
-    background-image: url("./images/waterBackground2.jpg");
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-
 .logcontainer {
-    background-image: url("./images/leafBackground2.webp"); 
-    background-repeat: no-repeat;
-    background-size: cover;
-    border: 3px solid rgb(255, 255, 255);
-    border-bottom: 3px solid rgb(0, 0, 0);
-    border-left: 3px solid rgb(0, 0, 0);
-    color: #000;
+    background-color: #e0f7df; /* Light background for contrast */
     padding: 40px;
     border-radius: 8px;
-    box-shadow: 10px -6px 8px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     max-width: 400px;
-    margin: 100px auto; 
-    animation: fading 0.3s ease-in;
+    margin: 100px auto; /* Center the form */
 }
 
 .login1 {
     display: block;
-    font-weight: 800;
-    font-size: 1.1rem;
-    color: #000000; /* Dark green color */
+    font-weight: bold;
+    color: #2e8b57; /* Dark green color */
     margin-bottom: 10px;
 }
 
@@ -49,35 +31,23 @@
 }
 
 button.login {
-    color: white;
-    background-image: url("./images/leafBackground3.jpeg");
-    background-size: cover;
+    background-color: #c2a875; /* Light brown background */
+    color: white; /* White text */
     border: none;
-    padding: 16px 0 16px 0;
-    margin: 10px 0  0 10px;
-    border-radius: 14px;
+    padding: 10px;
+    border-radius: 4px;
     cursor: pointer;
-    font-size: 20px;
-    &:hover{
-        opacity: 0.9;
-        color: #000;
-        font-weight: 700;
-
-    }
+    font-size: 16px;
 }
 
+button.login:hover {
+    background-color: #c3b18d; /* Darker brown on hover */
+}
+
+/* Responsive adjustments */
 @media screen and (max-width: 600px) {
     .logcontainer {
         width: 90%;
         padding: 20px;
-    }
-}
-
-@keyframes fading {
-    0%{
-        opacity: 0;
-    }
-    100%{
-        opacity: 1;
     }
 }

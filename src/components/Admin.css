@@ -74,6 +74,7 @@ h1 {
 
 .logout {
     background-color: #0147b0; /* Elegant herbal green */
+    background-color: #5a854c; /* Elegant herbal green */
     color: white;
 }
 
@@ -219,7 +220,7 @@ h1 {
 }
 
 .update-form-container input:focus {
-    border-color: #608952; /* Highlight border on focus */
+    border-color: #5a854c; /* Highlight border on focus */
 }
 
 /* Update Buttons */
@@ -256,6 +257,7 @@ h1 {
     border: none;
     border-radius: 50px; /* Rounded corners for a premium look */
     background-color: #3daa19; /* Herbal green */
+    background-color: #5a854c; /* Herbal green */
     color: white;
     font-size: 16px;
     font-weight: bold;

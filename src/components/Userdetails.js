@@ -67,7 +67,7 @@ const Userdetails = () => {
                     </tr>
                     <tr>
                         <th align="right">Quantity:</th>
-                        <td align="left">{user.quantity}</td>
+                        <td align="left">{user.quantity}ltr</td>
                     </tr>
                     <tr>
                         <th align="right">Description:</th>

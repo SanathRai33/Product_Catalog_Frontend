@@ -7,21 +7,16 @@ import savings from './images/savings.png';
 import jeera from './images/Jeera.png';
 import soap from './images/soap.png';
 import log from './images/log.png';
-import imag from './images/imag.png';
-import imag1 from './images/imag1.png';
-import imag2 from './images/imag2.png';
-import sp from './images/sp.png';
-import sp1 from './images/sp1.png';
-import sp2 from './images/sp2.png';
-
+import img from './images/img.png';
+import img1 from './images/img1.png';
+import img2 from './images/img2.png';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faEnvelope, faPhone } from '@fortawesome/free-solid-svg-icons'; // Email and Phone Icons
 import { faXTwitter, faInstagram, faFacebook } from '@fortawesome/free-brands-svg-icons'; // Social Icons
 
 const Productcatalog = () => {
     const navigate = useNavigate(); 
-    const images = [imag, imag1, imag2];
-    const soaps = [sp, sp1, sp2];
+    const images = [img, img1, img2];
     const [currentSlide, setCurrentSlide] = useState(0);
 
     useEffect(() => {
@@ -46,7 +41,7 @@ const Productcatalog = () => {
                 <p>Satvam! Herbal delight to your inner and outer body! Buy NOW and SAVE 20%.</p>
             </section>
 
-            <section className="hero2">
+            <section className="hero1">
                 <div className="slideshow-container">
                     {images.map((image, index) => (
                         <div
@@ -87,29 +82,7 @@ const Productcatalog = () => {
 
             <section>
                 <div className='band'>
-                </div>
-            </section>
-
-            <section className="hero2">
-                <div className="slideshow-container">
-                    {soaps.map((image, index) => (
-                        <div
-                            className="mySlides fade"
-                            key={index}
-                            style={{ display: index === currentSlide ? 'block' : 'none' }}>
-                            <img src={image} alt={`Slide ${index + 1}`} onClick={handleClick}/>
-                        </div>
-                    ))}
-                </div>
-                <br />
-                <div style={{ textAlign: "center" }}>
-                    {soaps.map((_, index) => (
-                        <span
-                            key={index}
-                            className={`dot ${index === currentSlide ? 'active' : ''}`}
-                            onClick={() => setCurrentSlide(index)}
-                        ></span>
-                    ))}
+                    
                 </div>
             </section>
 

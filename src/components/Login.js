@@ -37,20 +37,30 @@ const Login = () => {
     };
 
     return (
-        <div className='full'>
         <div className="logcontainer">
             <div>
                 <label className="login1" htmlFor='name'>Admin Name:</label>
-                <input type="text" id="name" className="login" value={admin}
-                    onChange={handleName} onKeyDown={handleKeyDown}/>
+                <input
+                    type="text"
+                    id="name"
+                    className="login"
+                    value={admin}
+                    onChange={handleName}
+                    onKeyDown={handleKeyDown}
+                />
             </div>
             <div>
                 <label className="login1" htmlFor='pass'>Password:</label>
-                <input type="password" id="pass" className="login" value={passwd}
-                    onChange={handlePasswd} onKeyDown={handleKeyDown}/>
+                <input
+                    type="password"
+                    id="pass"
+                    className="login"
+                    value={passwd}
+                    onChange={handlePasswd}
+                    onKeyDown={handleKeyDown}
+                />
             </div>
             <button className="login" onClick={handleLogin}>LOGIN</button>
-        </div>
         </div>
     );
 };

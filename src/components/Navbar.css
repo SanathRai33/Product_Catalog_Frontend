@@ -1,32 +1,28 @@
+/* Overall Navbar Container */
 .container {
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-start; /* Align items to the start to reduce spacing */
   align-items: center;
-  padding: 12px 20px;
-  background-color: #053906;
+  padding: 15px 20px; /* Reduced padding */
+  background-color: #053906; /* Light green theme */
   border-radius: 10px;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
   font-family: 'Montserrat', sans-serif;
 }
 
+/* Styling for 'Go Back' and 'Go Forward' buttons */
 .nav-icon-button {
   background-color: transparent;
-  border-radius: 50%;
-  border: 1px solid black;
+  border: none;
   color: #000000; /* Dark green for icons */
   font-size: 24px;
-  margin-right: 50px;
+  padding: 5px 10px; /* Reduced padding to bring icons closer */
   cursor: pointer;
   transition: color 0.3s ease;
-  padding-top: 5px;
-}
-
-.for{
-  margin-right: 600px;
 }
 
 .nav-icon-button:hover {
-  background-color: rgba(256, 256, 256, 0.5) /* Change icon color on hover */
+  color: #ffffff; /* Change icon color on hover */
 }
 
 /* Generic Link Styling */
@@ -35,25 +31,27 @@
   color: #ffffff;
   font-weight: 600;
   font-size: 18px;
-  padding: 8px 15px;
+  padding: 12px 25px;
   border-radius: 8px;
   background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
   transition: all 0.3s ease;
-  margin-left: 80px; /* Increased margin for more space between links */
+  margin-left: 100px; /* Increased margin for more space between links */
 }
 
+/* Subtle hover effect */
 .container a:hover {
   background-color: rgba(255, 255, 255, 0.4);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
   transform: translateY(-2px);
 }
 
-a.active {
-  border: 1px solid #000000; /* Highlight active page */
-  background-color: rgba(255, 255, 255, 0.793);
-  color: #000000;
+/* Active Link Styling */
+.container a.active {
+  border: 1px solid #ffffff; /* Highlight active page */
+  background-color: rgba(255, 255, 255, 0.3);
 }
 
+/* Responsive Design */
 @media (max-width: 768px) {
   .container {
     flex-direction: column;

@@ -16,17 +16,16 @@ const Navbar = () => {
 
   return (
     <div className="container">
-      <button onClick={goBack} className="nav-icon-button back">
+      <button onClick={goBack} className="nav-icon-button">
         <FaArrowLeft /> {/* Back Icon */}
       </button>
-      <button onClick={goForward} className="nav-icon-button for">
+      <button onClick={goForward} className="nav-icon-button">
         <FaArrowRight /> {/* Forward Icon */}
       </button>
       <NavLink to="/Home">Home</NavLink>
       <NavLink to="/User">Products</NavLink>
       <NavLink to="/Admin">Admin</NavLink>
       <NavLink to="/About">AboutUs</NavLink>
-      <NavLink to="/Contact">Contact</NavLink>
     </div>
   );
 };
