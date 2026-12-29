@@ -1,0 +1,483 @@
+
+.herbal-login-page {
+  --login-green: #053906;
+  --login-brown: #462626;
+  --login-cream: #F8F6ED;
+  --login-light-green: #E9EFE3;
+  --login-sage: #B6C99B;
+  --login-text: #51483C;
+  --login-muted: #777267;
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 20px;
+  overflow: hidden;
+  background: var(--login-cream);
+  font-family: "DM Sans", sans-serif;
+}
+
+.herbal-login-page * {
+  box-sizing: border-box;
+}
+
+/* Background Decoration */
+
+.login-background-decoration {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(5, 57, 6, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.login-decoration-one {
+  width: 500px;
+  height: 500px;
+  top: -260px;
+  right: -150px;
+}
+
+.login-decoration-two {
+  width: 350px;
+  height: 350px;
+  bottom: -190px;
+  left: -100px;
+}
+
+/* Main Card */
+
+.herbal-login-card {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  width: min(100%, 1000px);
+  min-height: 600px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(5, 57, 6, 0.08);
+  border-radius: 22px;
+  box-shadow: 0 25px 70px rgba(39, 50, 30, 0.13);
+}
+
+/* Branding Panel */
+
+.login-brand-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 600px;
+  padding: 45px;
+  overflow: hidden;
+  color: #fff;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(5, 57, 6, 0.86),
+      rgba(30, 65, 34, 0.78)
+    ),
+    url("../assets/images/waterBackground2.jpg") center / cover no-repeat;
+}
+
+.login-brand-panel::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  right: -150px;
+  bottom: -100px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+}
+
+.login-brand-panel::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  right: -95px;
+  bottom: -45px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+}
+
+.login-brand-content,
+.login-brand-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.login-brand-logo {
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 45px;
+  background: #fff;
+  border-radius: 17px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.login-brand-logo img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  border: none;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.login-brand-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d5e5c9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.login-brand-content h1 {
+  margin: 18px 0;
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 4vw, 43px);
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: left;
+}
+
+.login-brand-content h1 span {
+  color: #d3e2bd;
+}
+
+.login-brand-content > p {
+  max-width: 340px;
+  margin: 0;
+  color: #e2eadc;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.login-brand-divider {
+  width: 65px;
+  height: 2px;
+  margin: 30px 0 20px;
+  background: #b6c99b;
+}
+
+.login-brand-promise {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e2eadc;
+  font-size: 12px;
+}
+
+.login-brand-promise svg {
+  color: #b6c99b;
+}
+
+.login-brand-footer {
+  padding-top: 25px;
+  color: #d2dfcd;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+/* Login Form Panel */
+
+.login-form-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 55px 65px 30px;
+  background: #fff;
+}
+
+.login-mobile-logo {
+  display: none;
+}
+
+.login-form-content {
+  width: 100%;
+  max-width: 370px;
+  margin: auto;
+}
+
+.login-security-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 22px;
+  color: var(--login-green);
+  background: var(--login-light-green);
+  border-radius: 15px;
+  font-size: 21px;
+}
+
+.login-form-eyebrow {
+  color: #81936e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.login-form-content h2 {
+  margin: 10px 0;
+  color: var(--login-green);
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.login-form-description {
+  margin: 0 0 30px;
+  color: var(--login-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Form Fields */
+
+.login-field {
+  margin-bottom: 22px;
+}
+
+.login-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--login-text);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.login-field input {
+  width: 100%;
+  height: 49px;
+  padding: 0 14px;
+  color: var(--login-text);
+  background: #fdfdf9;
+  border: 1px solid #deded3;
+  border-radius: 8px;
+  outline: none;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.login-field input::placeholder {
+  color: #aaa99f;
+}
+
+.login-field input:focus {
+  background: #fff;
+  border-color: var(--login-green);
+  box-shadow: 0 0 0 3px rgba(5, 57, 6, 0.08);
+}
+
+.login-password-wrapper {
+  position: relative;
+}
+
+.login-password-wrapper input {
+  padding-right: 48px;
+}
+
+.login-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  transform: translateY(-50%);
+  color: var(--login-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.login-password-toggle:hover {
+  color: var(--login-green);
+}
+
+/* Error */
+
+.login-error-message {
+  padding: 12px 14px;
+  margin: 0 0 18px;
+  color: #a33a2c;
+  background: #fff1ed;
+  border: 1px solid #f1d1c9;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Submit Button */
+
+.login-submit-btn {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+  color: #fff;
+  background: var(--login-green);
+  border: none;
+  border-radius: 8px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.login-submit-btn:hover:not(:disabled) {
+  background: var(--login-brown);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(5, 57, 6, 0.15);
+}
+
+.login-submit-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* Security Note */
+
+.login-secure-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 25px;
+  color: #8a887d;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.login-secure-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #81936e;
+}
+
+.login-form-footer {
+  padding-top: 25px;
+  color: #99978b;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .herbal-login-card {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .login-brand-panel {
+    padding: 35px;
+  }
+
+  .login-form-panel {
+    padding: 45px 35px 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .herbal-login-page {
+    min-height: 100vh;
+    padding: 25px 15px;
+  }
+
+  .herbal-login-card {
+    width: min(100%, 460px);
+    min-height: auto;
+    grid-template-columns: 1fr;
+    border-radius: 17px;
+  }
+
+  .login-brand-panel {
+    display: none;
+  }
+
+  .login-form-panel {
+    padding: 35px 25px 25px;
+  }
+
+  .login-mobile-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 35px;
+    color: var(--login-green);
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  .login-mobile-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    margin: 0;
+    border: none;
+  }
+
+  .login-form-content {
+    margin: 0 auto;
+  }
+
+  .login-security-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .login-form-content h2 {
+    font-size: 31px;
+  }
+
+  .login-form-footer {
+    margin-top: 25px;
+  }
+}
+
+@media (max-width: 380px) {
+  .login-form-panel {
+    padding: 28px 18px 20px;
+  }
+
+  .login-mobile-logo {
+    font-size: 14px;
+  }
+
+  .login-form-content h2 {
+    font-size: 28px;
+  }
+
+  .login-form-description {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .herbal-login-page *,
+  .herbal-login-page *::before,
+  .herbal-login-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

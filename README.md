@@ -50,12 +50,13 @@ Product_Catalog/
     │   │   ├── Home.js             # Home Page
     │   │   ├── Product.js          # Product Display
     │   │   ├── Admin.js            # Admin Dashboard
-    │   │   ├── User.js             # User Profile
+    │   │   ├── Product.js          # Product Listing
+    │   │   ├── ProductDetails.js   # Product Details
     │   │   ├── Login.js            # Login Component
     │   │   ├── Form.js             # Product Form
     │   │   ├── About.js            # About Page
     │   │   ├── Contact.js          # Contact Page
-    │   │   ├── Usercontext.js      # User Context
+    │   │   ├── ProductContext.js   # Product Context
     │   │   ├── Authcontext.js      # Auth Context
     │   │   └── images/             # Component Assets
     │   ├── App.js

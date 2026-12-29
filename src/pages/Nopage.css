@@ -1,0 +1,154 @@
+.not-found-page {
+  position: relative;
+  display: flex;
+  min-height: 75vh;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 60px 24px;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(182, 201, 155, 0.22),
+      transparent 30%
+    ),
+    #f8f6ed;
+  font-family: "DM Sans", sans-serif;
+  text-align: center;
+}
+
+.not-found-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 660px;
+}
+
+.not-found-icon {
+  display: grid;
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 25px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9efe3;
+  color: #053906;
+  font-size: 1.8rem;
+}
+
+.not-found-label {
+  color: #777267;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.not-found-content h1 {
+  margin: 10px 0;
+  color: #053906;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(6rem, 18vw, 10rem);
+  line-height: 1;
+}
+
+.not-found-content h2 {
+  margin: 15px 0;
+  color: #462626;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+}
+
+.not-found-content p {
+  max-width: 470px;
+  margin: 15px auto 28px;
+  color: #777267;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.not-found-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 0 25px;
+  border: 1px solid #053906;
+  border-radius: 50px;
+  background: #053906;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 250ms ease;
+}
+
+.not-found-button:hover {
+  transform: translateY(-3px);
+  background: #315c35;
+  box-shadow: 0 8px 20px rgba(5, 57, 6, 0.16);
+}
+
+.not-found-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px auto 0;
+  border: none;
+  background: transparent;
+  color: #462626;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 200ms ease;
+}
+
+.not-found-back:hover {
+  color: #053906;
+}
+
+.not-found-decoration {
+  position: absolute;
+  border: 1px solid rgba(5, 57, 6, 0.12);
+  border-radius: 50%;
+}
+
+.decoration-one {
+  top: 10%;
+  left: 8%;
+  width: 170px;
+  height: 170px;
+}
+
+.decoration-two {
+  right: 8%;
+  bottom: 10%;
+  width: 230px;
+  height: 230px;
+}
+
+@media (max-width: 480px) {
+  .not-found-page {
+    min-height: 70vh;
+    padding: 45px 20px;
+  }
+
+  .not-found-content h1 {
+    font-size: 7rem;
+  }
+
+  .not-found-content p {
+    font-size: 0.88rem;
+  }
+
+  .decoration-one {
+    width: 90px;
+    height: 90px;
+  }
+
+  .decoration-two {
+    width: 120px;
+    height: 120px;
+  }
+}
