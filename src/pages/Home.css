@@ -381,10 +381,14 @@
     background: var(--home-cream);
 }
 
-.feature-image img {
+.feature-image .icon {
     width: 65px;
     height: 65px;
-    object-fit: contain;
+    padding: 4px;
+    object-fit: cover;
+    color: var(--home-green);
+    border: 3px solid var(--home-green);
+    border-radius: 50%;
 }
 
 .feature-title {

@@ -1,13 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./Home.css";
-
-import doorstep from "../assets/images/doorstep.png";
-import herbal from "../assets/images/herbal.png";
-import savings from "../assets/images/savings.png";
 import jeera from "../assets/images/Jeera.png";
 import soap from "../assets/images/soap.png";
-import log from "../assets/images/log.png";
 import imag from "../assets/images/imag.png";
 import imag1 from "../assets/images/imag1.png";
 import imag2 from "../assets/images/imag2.png";
@@ -21,33 +16,26 @@ import {
   faChevronLeft,
   faChevronRight,
   faLeaf,
-  faLocationDot,
-  faPhone,
-  faEnvelope,
 } from "@fortawesome/free-solid-svg-icons";
-
-import {
-  faXTwitter,
-  faInstagram,
-  faFacebook,
-} from "@fortawesome/free-brands-svg-icons";
+import { FaTruckFast, FaLeaf,  } from "react-icons/fa6";
+import { GiReceiveMoney } from "react-icons/gi";
 
 const heroImages = [imag, imag1, imag2];
 const soapImages = [sp, sp1, sp2];
 
 const features = [
   {
-    image: doorstep,
+    image: FaTruckFast,
     title: "Doorstep Delivery",
     description: "Convenient delivery within 5 km. ₹500.",
   },
   {
-    image: herbal,
+    image: FaLeaf,
     title: "Herbal Products",
     description: "Explore our range of herbal products.",
   },
   {
-    image: savings,
+    image: GiReceiveMoney,
     title: "Great Value",
     description: "Enjoy thoughtful products at affordable prices.",
   },
@@ -217,7 +205,9 @@ const Productcatalog = () => {
                 onClick={handleClick}
               >
                 <span className="feature-image">
-                  <img src={feature.image} alt="" />
+                  {/* <img src={feature.image} alt="" /> */}
+                  <feature.image className="icon" />
+
                 </span>
                 <span className="feature-title">{feature.title}</span>
                 <span className="feature-description">
