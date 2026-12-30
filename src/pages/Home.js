@@ -3,12 +3,12 @@ import { useNavigate } from "react-router-dom";
 import "./Home.css";
 import jeera from "../assets/images/Jeera.png";
 import soap from "../assets/images/soap.png";
-import imag from "../assets/images/imag.png";
-import imag1 from "../assets/images/imag1.png";
-import imag2 from "../assets/images/imag2.png";
-import sp from "../assets/images/sp.png";
-import sp1 from "../assets/images/sp1.png";
-import sp2 from "../assets/images/sp2.png";
+import bottle1 from "../assets/images/bt1.png";
+import bottle2 from "../assets/images/bt2.png";
+import bottle3 from "../assets/images/bt3.png";
+import soap1 from "../assets/images/sp1.png";
+import soap2 from "../assets/images/sp2.png";
+import soap3 from "../assets/images/sp3.png";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -20,8 +20,8 @@ import {
 import { FaTruckFast, FaLeaf,  } from "react-icons/fa6";
 import { GiReceiveMoney } from "react-icons/gi";
 
-const heroImages = [imag, imag1, imag2];
-const soapImages = [sp, sp1, sp2];
+const heroImages = [bottle1, bottle2, bottle3];
+const soapImages = [soap1, soap2, soap3];
 
 const features = [
   {
