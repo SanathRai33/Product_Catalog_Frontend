@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -10,4 +12,13 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+:root {
+  --herbal-green: #053906;
+  --herbal-brown: #462626;
+  --herbal-cream: #f8f6ed;
+  --herbal-light: #e9efe3;
+  --herbal-accent: #b6c99b;
+  --herbal-white: #ffffff;
 }

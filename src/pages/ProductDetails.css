@@ -1,0 +1,487 @@
+
+/* =========================================
+   PRODUCT DETAILS - PREMIUM BOTANICAL
+========================================= */
+
+.product-details-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 24px 55px;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+    color: #462626;
+}
+
+/* Breadcrumb */
+
+.product-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    color: #777b69;
+}
+
+.product-breadcrumb button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: none;
+    background: none;
+    color: #053906;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.25s ease;
+}
+
+.product-breadcrumb button:hover {
+    color: #8a6846;
+}
+
+/* Main Card */
+
+.product-details-card {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 45px;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e6e9df;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(5, 57, 6, 0.07);
+    overflow: hidden;
+}
+
+/* Image Section */
+
+.product-image-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.botanical-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    padding: 9px 15px;
+    margin-bottom: 22px;
+    border-radius: 30px;
+    background: #e9efe3;
+    color: #053906;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.product-image-wrapper {
+    width: 100%;
+    height: 410px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #f8f6ed;
+    border-radius: 18px;
+}
+
+.detail-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+
+.detail-img:hover {
+    transform: scale(1.04);
+}
+
+.image-caption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+    color: #718365;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Product Information */
+
+.product-info-section {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-category {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #718c5d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.product-info-section h1 {
+    margin: 16px 0 8px;
+    color: #053906;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.product-tagline {
+    margin: 0;
+    color: #898779;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Price */
+
+.product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 25px 0;
+    padding: 20px;
+    background: #e9efe3;
+    border-radius: 14px;
+    border-left: 4px solid #053906;
+}
+
+.product-price span {
+    color: #68775c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.product-price strong {
+    color: #053906;
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+}
+
+/* Product Meta */
+
+.product-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 10px;
+    background: #faf9f4;
+    border: 1px solid #eeece3;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.meta-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9efe3;
+    color: #053906;
+    border-radius: 10px;
+}
+
+.meta-item div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.meta-item span {
+    color: #898779;
+    font-size: 11px;
+}
+
+.meta-item strong {
+    color: #462626;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* Description and Ingredients */
+
+.product-description,
+.product-ingredients {
+    padding: 18px 0;
+    border-top: 1px solid #e9e8df;
+}
+
+.product-description h3,
+.product-ingredients h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 12px;
+    color: #053906;
+    font-family: "Playfair Display", serif;
+    font-size: 19px;
+}
+
+.product-description p,
+.product-ingredients p {
+    margin: 0;
+    color: #777568;
+    font-size: 14px;
+    line-height: 1.9;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* Trust Message */
+
+.product-trust {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 15px;
+    background: #f8f6ed;
+    border-radius: 10px;
+    color: #053906;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Bottom Note */
+
+.product-bottom-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    color: #718365;
+    text-align: center;
+}
+
+.product-bottom-note p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Loading and Error States */
+
+.product-state {
+    min-height: 450px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    color: #462626;
+}
+
+.loading-leaf {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9efe3;
+    color: #053906;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.product-state h2 {
+    margin: 0 0 10px;
+    font-family: "Playfair Display", serif;
+    color: #053906;
+}
+
+.product-state p {
+    color: #858477;
+    font-size: 14px;
+}
+
+.error-state svg {
+    color: #8b4b3f;
+    margin-bottom: 15px;
+}
+
+.error-state button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 22px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 9px;
+    background: #053906;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+.error-state button:hover {
+    background: #462626;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+    .product-details-card {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 25px;
+    }
+
+    .product-image-wrapper {
+        height: 340px;
+    }
+
+    .product-meta {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+    .product-details-page {
+        padding: 22px 14px 35px;
+    }
+
+    .product-breadcrumb {
+        margin-bottom: 18px;
+        font-size: 12px;
+    }
+
+    .product-details-card {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        padding: 17px;
+        border-radius: 16px;
+    }
+
+    .product-image-section {
+        width: 100%;
+    }
+
+    .botanical-label {
+        align-self: flex-start;
+        margin-bottom: 14px;
+    }
+
+    .product-image-wrapper {
+        height: 290px;
+        padding: 15px;
+    }
+
+    .product-info-section h1 {
+        font-size: 30px;
+    }
+
+    .product-tagline {
+        font-size: 13px;
+    }
+
+    .product-price {
+        margin: 18px 0;
+        padding: 16px;
+    }
+
+    .product-price strong {
+        font-size: 28px;
+    }
+
+    .product-meta {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .meta-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px 9px;
+    }
+
+    .meta-item span {
+        font-size: 10px;
+    }
+
+    .meta-item strong {
+        font-size: 12px;
+    }
+
+    .product-description h3,
+    .product-ingredients h3 {
+        font-size: 18px;
+    }
+
+    .product-description p,
+    .product-ingredients p {
+        font-size: 13px;
+    }
+
+    .product-bottom-note {
+        gap: 7px;
+    }
+
+    .product-bottom-note p {
+        font-size: 11px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 360px) {
+    .product-meta {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image-wrapper {
+        height: 240px;
+    }
+
+    .product-details-card {
+        padding: 13px;
+    }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .detail-img,
+    .product-breadcrumb button,
+    .error-state button {
+        transition: none;
+    }
+}

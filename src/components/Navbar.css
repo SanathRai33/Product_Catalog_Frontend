@@ -1,69 +1,340 @@
-/* Overall Navbar Container */
-.container {
+.navbar-wrapper {
+  width: 100%;
+  padding: 14px 24px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  font-family: "DM Sans", sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  min-height: 76px;
+  padding: 12px 26px;
   display: flex;
-  justify-content: flex-start; /* Align items to the start to reduce spacing */
   align-items: center;
-  padding: 15px 20px; /* Reduced padding */
-  background-color: #053906; /* Light green theme */
-  border-radius: 10px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-  font-family: 'Montserrat', sans-serif;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--herbal-green);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(5, 57, 6, 0.16);
+  position: relative;
 }
 
-/* Styling for 'Go Back' and 'Go Forward' buttons */
-.nav-icon-button {
-  background-color: transparent;
-  border: none;
-  color: #000000; /* Dark green for icons */
-  font-size: 24px;
-  padding: 5px 10px; /* Reduced padding to bring icons closer */
-  cursor: pointer;
-  transition: color 0.3s ease;
-}
+/* Brand */
 
-.nav-icon-button:hover {
-  color: #ffffff; /* Change icon color on hover */
-}
-
-/* Generic Link Styling */
-.container a {
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   text-decoration: none;
-  color: #ffffff;
-  font-weight: 600;
-  font-size: 18px;
-  padding: 12px 25px;
-  border-radius: 8px;
-  background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
-  transition: all 0.3s ease;
-  margin-left: 100px; /* Increased margin for more space between links */
+  flex-shrink: 0;
 }
 
-/* Subtle hover effect */
-.container a:hover {
-  background-color: rgba(255, 255, 255, 0.4);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: var(--herbal-accent);
+  color: var(--herbal-green);
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.nav-brand:hover .brand-icon {
+  transform: rotate(-10deg) scale(1.06);
+}
+
+.brand-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brand-name {
+  color: var(--herbal-white);
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+.brand-tagline {
+  color: var(--herbal-accent);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* Navigation links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 15px;
+  border-radius: 9px;
+  white-space: nowrap;
+  transition:
+    color 0.3s ease,
+    background 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 50%;
+  bottom: 5px;
+  background: var(--herbal-accent);
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--herbal-white);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 55%;
+}
+
+.nav-link.active {
+  color: var(--herbal-accent);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* History actions */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.nav-history-button {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--herbal-white);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-history-button:hover {
+  background: var(--herbal-accent);
+  border-color: var(--herbal-accent);
+  color: var(--herbal-green);
   transform: translateY(-2px);
 }
 
-/* Active Link Styling */
-.container a.active {
-  border: 1px solid #ffffff; /* Highlight active page */
-  background-color: rgba(255, 255, 255, 0.3);
+/* Hamburger */
+
+.hamburger-button {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 11px;
+  background: transparent;
+  color: var(--herbal-white);
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-  .container {
-    flex-direction: column;
-    padding: 20px;
-    background-color: #88b389;
+.hamburger-button:hover {
+  background: var(--herbal-accent);
+  color: var(--herbal-green);
+}
+
+/* Mobile-only history controls */
+
+.mobile-nav-controls {
+  display: none;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 900px) {
+  .navbar-wrapper {
+    padding: 12px 16px;
   }
 
-  .container a {
+  .navbar {
+    padding: 12px 18px;
+  }
+
+  .hamburger-button {
+    display: flex;
+  }
+
+  .nav-history-button {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 16px;
+    background: var(--herbal-cream);
+    border: 1px solid rgba(5, 57, 6, 0.12);
+    border-radius: 16px;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.16);
+    transform-origin: top;
+    animation: menuReveal 0.25s ease;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    color: var(--herbal-brown);
+    padding: 13px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+  }
+
+  .nav-link:hover {
+    background: rgba(5, 57, 6, 0.08);
+    color: var(--herbal-green);
+  }
+
+  .nav-link.active {
+    background: var(--herbal-green);
+    color: var(--herbal-white);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .mobile-nav-controls {
+    display: flex;
+    gap: 10px;
+    padding-top: 14px;
+    margin-top: 8px;
+    border-top: 1px solid rgba(70, 38, 38, 0.15);
+  }
+
+  .mobile-nav-controls button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px;
+    border: 1px solid rgba(5, 57, 6, 0.2);
+    border-radius: 9px;
+    background: var(--herbal-light);
+    color: var(--herbal-green);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .mobile-nav-controls button:hover {
+    background: var(--herbal-green);
+    color: var(--herbal-white);
+  }
+}
+
+@keyframes menuReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scaleY(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 480px) {
+  .navbar-wrapper {
     padding: 10px;
-    font-size: 16px;
-    width: 100%;
-    text-align: center;
-    margin-bottom: 10px;
+  }
+
+  .navbar {
+    min-height: 66px;
+    padding: 10px 13px;
+    border-radius: 14px;
+    gap: 10px;
+  }
+
+  .brand-icon {
+    width: 39px;
+    height: 39px;
+    font-size: 19px;
+  }
+
+  .brand-name {
+    font-size: 19px;
+  }
+
+  .brand-tagline {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .hamburger-button {
+    width: 39px;
+    height: 39px;
+  }
+
+  .nav-links {
+    top: calc(100% + 9px);
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar *,
+  .navbar *::before,
+  .navbar *::after,
+  .nav-links {
+    animation: none !important;
+    transition: none !important;
   }
 }

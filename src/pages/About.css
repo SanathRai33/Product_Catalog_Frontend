@@ -1,0 +1,674 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --herbal-green: #053906;
+  --herbal-brown: #462626;
+  --herbal-cream: #F8F6ED;
+  --herbal-light: #E9EFE3;
+  --herbal-accent: #B6C99B;
+  --herbal-white: #FFFFFF;
+  --herbal-text: #51483C;
+  --herbal-muted: #777267;
+}
+
+.about-us {
+  width: 100%;
+  overflow: hidden;
+  color: var(--herbal-text);
+  background: var(--herbal-cream);
+  font-family: "DM Sans", sans-serif;
+}
+
+.about-us * {
+  box-sizing: border-box;
+}
+
+.about-us button,
+.about-us a {
+  font-family: inherit;
+}
+
+.about-us button {
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 55px;
+  padding: 75px 8%;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(182, 201, 155, 0.16),
+      transparent 35%
+    ),
+    var(--herbal-green);
+}
+
+.about-hero-content {
+  max-width: 620px;
+  animation: aboutFadeUp 0.8s ease both;
+}
+
+.about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border: 1px solid rgba(182, 201, 155, 0.35);
+  border-radius: 30px;
+  color: var(--herbal-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.about-hero h1 {
+  margin: 28px 0 20px;
+  color: var(--herbal-white);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.5rem, 5vw, 4.3rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.about-hero h1 span {
+  display: block;
+  color: var(--herbal-accent);
+}
+
+.about-hero-content > p {
+  max-width: 540px;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.about-primary-button,
+.about-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 15px 25px;
+  border: 1px solid var(--herbal-accent);
+  border-radius: 9px;
+  background: var(--herbal-accent);
+  color: var(--herbal-green);
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.about-primary-button:hover,
+.about-cta-button:hover {
+  background: transparent;
+  color: var(--herbal-white);
+  transform: translateY(-3px);
+}
+
+.about-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 35px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.about-note-line {
+  width: 35px;
+  height: 1px;
+  background: var(--herbal-accent);
+}
+
+.about-hero-image {
+  height: 420px;
+  position: relative;
+  border: 8px solid rgba(255, 255, 255, 0.09);
+  border-radius: 180px 180px 20px 20px;
+  overflow: hidden;
+  animation: aboutFadeUp 1s ease both;
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.about-hero-image:hover img {
+  transform: scale(1.06);
+}
+
+.about-image-caption {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  background: rgba(5, 57, 6, 0.85);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+/* COMMON SECTION HEADING */
+
+.about-section-heading {
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.about-section-heading > span,
+.about-philosophy-content > span {
+  color: var(--herbal-green);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.about-section-heading h2 {
+  margin: 15px 0;
+  color: var(--herbal-brown);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.about-section-heading p {
+  color: var(--herbal-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* STORY SECTION */
+
+.about-story {
+  padding: 90px 8%;
+  background: var(--herbal-cream);
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.about-story-card {
+  padding: 35px 28px;
+  border: 1px solid rgba(5, 57, 6, 0.1);
+  border-radius: 16px;
+  background: var(--herbal-white);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-story-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(5, 57, 6, 0.1);
+}
+
+.about-story-card.featured {
+  background: var(--herbal-green);
+  color: var(--herbal-white);
+}
+
+.about-story-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 23px;
+  border-radius: 14px;
+  background: var(--herbal-light);
+  color: var(--herbal-green);
+  font-size: 22px;
+}
+
+.featured .about-story-icon {
+  background: var(--herbal-accent);
+}
+
+.about-story-card h3 {
+  margin-bottom: 13px;
+  color: var(--herbal-brown);
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+}
+
+.about-story-card.featured h3 {
+  color: var(--herbal-white);
+}
+
+.about-story-card p {
+  margin: 0;
+  color: var(--herbal-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-story-card.featured p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* PHILOSOPHY SECTION */
+
+.about-philosophy {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 75px;
+  padding: 90px 9%;
+  background: var(--herbal-light);
+}
+
+.about-philosophy-image {
+  height: 460px;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 15px 15px 0 rgba(5, 57, 6, 0.12);
+}
+
+.about-philosophy-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.about-philosophy-image:hover img {
+  transform: scale(1.05);
+}
+
+.about-philosophy-content h2 {
+  margin: 18px 0;
+  color: var(--herbal-brown);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3.5vw, 3.2rem);
+  line-height: 1.25;
+}
+
+.about-philosophy-content p {
+  color: var(--herbal-muted);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.about-philosophy-content p:first-of-type {
+  color: var(--herbal-green);
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.about-text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  padding: 13px 0;
+  border: none;
+  border-bottom: 2px solid var(--herbal-green);
+  background: transparent;
+  color: var(--herbal-green);
+  font-size: 14px;
+  font-weight: 700;
+  transition: gap 0.3s ease;
+}
+
+.about-text-button:hover {
+  gap: 19px;
+}
+
+/* IMAGE SHOWCASE */
+
+.about-showcase {
+  padding: 90px 8%;
+  background: var(--herbal-cream);
+}
+
+.about-carousel {
+  max-width: 1050px;
+  height: 480px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--herbal-green);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.13);
+}
+
+.about-carousel > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+  animation: aboutImageFade 0.8s ease;
+}
+
+.about-carousel-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 55px;
+  background: linear-gradient(
+    0deg,
+    rgba(5, 57, 6, 0.92),
+    rgba(5, 57, 6, 0.15) 75%,
+    transparent
+  );
+  pointer-events: none;
+}
+
+.about-carousel-overlay > * {
+  pointer-events: auto;
+}
+
+.about-carousel-overlay span {
+  color: var(--herbal-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-carousel-overlay h3 {
+  margin: 12px 0 20px;
+  color: white;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.about-carousel-overlay button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border: 1px solid var(--herbal-accent);
+  border-radius: 8px;
+  background: var(--herbal-accent);
+  color: var(--herbal-green);
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.about-carousel-overlay button:hover {
+  background: transparent;
+  color: white;
+}
+
+.about-carousel-dots {
+  position: absolute;
+  right: 30px;
+  bottom: 32px;
+  display: flex;
+  gap: 9px;
+}
+
+.about-carousel-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.55);
+  transition: all 0.3s ease;
+}
+
+.about-carousel-dots button.active {
+  width: 30px;
+  background: var(--herbal-accent);
+}
+
+/* CTA SECTION */
+
+.about-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 85px 20px;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(182, 201, 155, 0.17),
+      transparent 45%
+    ),
+    var(--herbal-green);
+  text-align: center;
+}
+
+.about-cta > svg {
+  margin-bottom: 20px;
+  color: var(--herbal-accent);
+  font-size: 32px;
+}
+
+.about-cta > span {
+  color: var(--herbal-accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-cta h2 {
+  max-width: 720px;
+  margin: 18px 0;
+  color: white;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.25;
+}
+
+.about-cta p {
+  max-width: 550px;
+  margin-bottom: 28px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ANIMATIONS */
+
+@keyframes aboutFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aboutImageFade {
+  from {
+    opacity: 0.5;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .about-hero {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 30px;
+    padding: 65px 5%;
+  }
+
+  .about-hero-image {
+    height: 350px;
+  }
+
+  .about-story,
+  .about-showcase {
+    padding: 70px 5%;
+  }
+
+  .about-philosophy {
+    gap: 35px;
+    padding: 70px 6%;
+  }
+
+  .about-story-grid {
+    gap: 15px;
+  }
+
+  .about-story-card {
+    padding: 25px 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 55px 22px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(2.3rem, 10vw, 3.2rem);
+  }
+
+  .about-hero-content > p {
+    font-size: 14px;
+  }
+
+  .about-hero-image {
+    width: 100%;
+    height: 340px;
+    border-radius: 130px 130px 18px 18px;
+  }
+
+  .about-story {
+    padding: 65px 20px;
+  }
+
+  .about-section-heading {
+    margin-bottom: 30px;
+  }
+
+  .about-section-heading h2 {
+    font-size: 2rem;
+  }
+
+  .about-story-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .about-story-card {
+    padding: 28px;
+  }
+
+  .about-philosophy {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 65px 22px;
+  }
+
+  .about-philosophy-image {
+    height: 320px;
+  }
+
+  .about-philosophy-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .about-showcase {
+    padding: 65px 20px;
+  }
+
+  .about-carousel {
+    height: 380px;
+  }
+
+  .about-carousel-overlay {
+    padding: 25px;
+    padding-bottom: 65px;
+  }
+
+  .about-carousel-overlay h3 {
+    font-size: 2rem;
+  }
+
+  .about-carousel-dots {
+    right: 25px;
+    bottom: 28px;
+  }
+
+  .about-cta {
+    padding: 70px 22px;
+  }
+}
+
+/* EXTRA SMALL SCREENS */
+
+@media (max-width: 380px) {
+  .about-hero {
+    padding: 45px 17px;
+  }
+
+  .about-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .about-hero-image {
+    height: 280px;
+  }
+
+  .about-carousel {
+    height: 320px;
+  }
+
+  .about-carousel-overlay {
+    padding: 18px;
+    padding-bottom: 60px;
+  }
+
+  .about-primary-button,
+  .about-cta-button {
+    width: 100%;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-us *,
+  .about-us *::before,
+  .about-us *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
